@@ -1,0 +1,29 @@
+{
+  "name": "gas_ai_sample",
+  "version": "1.0.0",
+  "description": "gas_ai_sample",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsx build.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@types/google-apps-script": "^2.0.4"
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.0.6-alpha",
+    "@types/node": "^24.0.14",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "esbuild": "^0.25.6",
+    "esbuild-plugin-copy": "^2.1.1",
+    "tslint": "^5.20.1",
+    "typescript": "^5.3.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

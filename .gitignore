@@ -1,0 +1,7 @@
+.DS_Store
+.env
+node_modules/
+dist/
+.clasprc.json
+scriptProperties.json
+client_secret*.jsongit 
